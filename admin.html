@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Daily Check</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Administração</h1>
+            <a href="index.html" class="btn btn-secondary">Voltar</a>
+        </header>
+
+        <div id="loginForm" class="login-form">
+            <h2>Acesso Restrito</h2>
+            <input type="password" id="passwordInput" placeholder="Digite a senha" class="input">
+            <button id="loginBtn" class="btn btn-primary">Entrar</button>
+        </div>
+
+        <div id="adminPanel" class="admin-panel" style="display: none;">
+            <div class="form-section">
+                <h2>Cadastrar Nova Pessoa</h2>
+                <form id="personForm">
+                    <input type="text" id="nameInput" placeholder="Nome" class="input" required>
+                    <input type="text" id="squadInput" placeholder="Squad" class="input" required>
+                    <input type="file" id="photoInput" accept="image/*" class="input" required>
+                    <button type="submit" class="btn btn-primary">Cadastrar</button>
+                </form>
+            </div>
+
+            <div class="people-list">
+                <h2>Pessoas Cadastradas</h2>
+                <div id="peopleList">
+                    <!-- Lista de pessoas será carregada aqui -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
